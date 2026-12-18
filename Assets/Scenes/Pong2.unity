@@ -258,9 +258,10 @@ GameObject:
   - component: {fileID: 204339057}
   - component: {fileID: 204339056}
   - component: {fileID: 204339055}
+  - component: {fileID: 204339059}
   m_Layer: 0
   m_Name: PlayerTwo
-  m_TagString: Untagged
+  m_TagString: PaloPlayer
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -353,11 +354,26 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.5, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 2, z: 1}
+  m_LocalScale: {x: 0.5, y: 3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &204339059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 204339054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 096c318d474a0fd409969f32bf78d6dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInput
+  directionUp: 273
+  directionDown: 274
+  speed: 2
 --- !u!1 &300805865
 GameObject:
   m_ObjectHideFlags: 0
@@ -556,6 +572,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallBehaviour
   speed: 2
+  incrementSpeed: 0.5
+  maxBallSpeed: 60
 --- !u!65 &417441249
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -877,9 +895,10 @@ GameObject:
   - component: {fileID: 1011801489}
   - component: {fileID: 1011801488}
   - component: {fileID: 1011801487}
+  - component: {fileID: 1011801491}
   m_Layer: 0
   m_Name: PlayerOne
-  m_TagString: Untagged
+  m_TagString: PaloPlayer
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -972,11 +991,26 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.5, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 2, z: 1}
+  m_LocalScale: {x: 0.5, y: 3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1011801491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1011801486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 096c318d474a0fd409969f32bf78d6dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInput
+  directionUp: 273
+  directionDown: 274
+  speed: 2
 --- !u!1 &1391352804
 GameObject:
   m_ObjectHideFlags: 0
@@ -991,7 +1025,7 @@ GameObject:
   - component: {fileID: 1391352805}
   m_Layer: 0
   m_Name: Tope superior
-  m_TagString: Untagged
+  m_TagString: Borde
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1103,7 +1137,7 @@ GameObject:
   - component: {fileID: 1424891054}
   m_Layer: 0
   m_Name: Tope inferior
-  m_TagString: Untagged
+  m_TagString: Borde
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
